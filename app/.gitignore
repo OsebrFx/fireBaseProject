@@ -1,0 +1,5 @@
+/build
+
+# IMPORTANT: google-services.json يحتوي على معلومات سرية
+# لا تضعه في git!
+google-services.json

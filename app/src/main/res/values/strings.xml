@@ -1,0 +1,25 @@
+<resources>
+    <!-- اسم التطبيق -->
+    <string name="app_name">Firebase Project</string>
+
+    <!-- Strings للـ MainActivity -->
+    <string name="hello_world">مرحبا بيك! 👋</string>
+    <string name="loading_token">جاري تحميل FCM Token…</string>
+
+    <!-- Strings للإشعارات -->
+    <string name="default_notification_channel_id">fcm_default_channel</string>
+    <string name="default_notification_channel_name">إشعارات عامة</string>
+    <string name="default_notification_channel_description">قناة للإشعارات العامة للتطبيق</string>
+
+    <!-- رسائل Toast -->
+    <string name="permission_granted">تم قبول إذن الإشعارات ✅</string>
+    <string name="permission_denied">إذن الإشعارات مرفوض. الإشعارات ما غاديش تظهر ❌</string>
+    <string name="token_success">تم جلب Token بنجاح ✅</string>
+    <string name="token_failed">فشل جلب Token ❌</string>
+    <string name="subscribed_to_topic">تم الاشتراك في موضوع الأخبار ✅</string>
+    <string name="subscription_failed">فشل الاشتراك في موضوع الأخبار ❌</string>
+
+    <!-- Default notification strings -->
+    <string name="notification_title">إشعار</string>
+    <string name="notification_body">لديك رسالة جديدة</string>
+</resources>
